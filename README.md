@@ -1,70 +1,191 @@
-
 <h1 align="center">🌸 Alena Vodopianova 🌸</h1>
 
+<h3 align="center">Software Developer · RPA & AI Engineer</h3>
 
-<img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExczVuZzhxN2Y4cDlmYXR0ODdqbnZkbDVmbzB2YTNiYjExZ3NxaHNsbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/umYMU8G2ixG5mJBDo5/giphy.gif" width="200" align="left">
 <p align="center">
-  💻  Software Design & Cloud Computing Student | 🎮 Future Game Dev | 🌍 Based in Graz, Austria
+  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExczVuZzhxN2Y4cDlmYXR0ODdqbnZkbDVmbzB2YTNiYjExZ3NxaHNsbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/umYMU8G2ixG5mJBDo5/giphy.gif" width="200" alt="Original animated GIF"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/AlenaStone/anothercv/blob/8b8cf91a58688af2b1fe98092b563a6fb1d6e55f/Lebenslauf%20Alena%20Vodopianova%20Junior%20Software%20Developer2.pdf">📄 CV (PDF)</a> •
-  <a href="mailto:alonsoy75@gmail.com">📫 Email</a> •
-  <a href="https://www.linkedin.com/in/alena-vodopianova-723b32b0/">🔗 LinkedIn •</a>
-  <a href="https://github.com/AlenaStone/anothercv/blob/8b8cf91a58688af2b1fe98092b563a6fb1d6e55f/Lebenslauf%20Alena%20Vodopianova%20Junior%20Software%20Developer2.pdf">🎮 Portfolio </a>
+  💻 Software Design & Cloud Computing at FH JOANNEUM<br/>
+  🤖 Digital & AI Enablement at AT&amp;S<br/>
+  📍 Graz, Austria
 </p>
-<br clear="left"/>
-
-
------
-
-
-<h1 align="center"> 💫 About Me </h1>
 
 <p align="center">
-Hi everyone, my name is Alena! 👋<br><br>
-I'm a student of <strong>Software Design & Cloud Computing</strong> at FH JOANNEUM in Graz (4th semester).<br>
-I'm currently looking for a <strong>job or an internship</strong> where I can grow and contribute.<br><br>
-Java is my true love ☕, and I’d love to build my career around it. However, I’m also familiar with other languages — you can check them out below! 👇<br><br>
-For me, coding is like a game of Sudoku. Even though it can make me anxious sometimes (okay, more than sometimes 😅), I keep coming back to it every single time and can easily spend days staring at the screen.<br><br>
-I’m highly curious, always bursting with a million ideas (usually way too complex for my current experience, haha), and deeply responsible.<br><br>
-I hope you find something useful in my projects, or hey — feel free to just hang out and play my games! 🎮
+  <a href="https://alenastone.github.io/anothercv/"><img src="https://img.shields.io/badge/Portfolio-B49ADB?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/alena-vodopianova-723b32b0/"><img src="https://img.shields.io/badge/LinkedIn-7BA7D7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:alonsoy75@gmail.com"><img src="https://img.shields.io/badge/Email-D69CA8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 ---
 
-## 💻 Tech Stack
-
-<p align="center" >
-  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"/>
-  <img src="https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white"/>
-  <img src="https://img.shields.io/badge/powershell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Itch.io-%23FF0B34.svg?style=for-the-badge&logo=Itch.io&logoColor=white"/>
-  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white"/>
- <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
- <img src="https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white"/>
-  
-</p>
-
-## 📊 GitHub Stats
+<h2 align="center">💫 About Me</h2>
 
 <p align="center">
-  <img src = "https://www.codewars.com/users/AlenaStone/badges/large" /> <br>
-  <br>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AlenaStone&theme=merko&hide_border=false" alt="GitHub Streak" /><br>
+  Hi, I'm Alena! 👋<br/><br/>
+  I'm studying <strong>Software Design & Cloud Computing</strong> at FH JOANNEUM
+  and working in <strong>Digital & AI Enablement at AT&amp;S</strong>.<br/><br/>
+  I enjoy building applications and automating repetitive workflows,
+  particularly where software, business processes and enterprise systems meet.<br/><br/>
+  Java is the language that got me hooked on programming ☕,
+  but I'm always curious about new tools and technologies.<br/><br/>
+  For me, coding feels a bit like Sudoku: solving one small problem at a time
+  until the bigger picture finally makes sense.<br/><br/>
+  Before moving into software development, I worked in education.
+  Teaching helped me explain complex ideas and approach problems from different perspectives.<br/><br/>
+  I also love games, experimenting with side projects and occasionally coming up
+  with more ideas than I can realistically finish. 🎮
+</p>
+
+---
+
+<h2 align="center">🛠️ Languages & Technologies</h2>
+
+<h3 align="center">💻 Programming & Web</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/C%23-7A4EAB?style=for-the-badge&logo=dotnet&logoColor=white" alt="C%23"/>
+  <img src="https://img.shields.io/badge/JavaScript-D4B63A?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+  <img src="https://img.shields.io/badge/SQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell"/>
+</p>
+
+<h3 align="center">☕ Frameworks & Development</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/JavaFX-8F7AC2?style=for-the-badge&logo=openjdk&logoColor=white" alt="JavaFX"/>
+  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring"/>
+  <img src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven"/>
+  <img src="https://img.shields.io/badge/JSON-6F7185?style=for-the-badge&logo=json&logoColor=white" alt="JSON"/>
+  <img src="https://img.shields.io/badge/Markdown-666677?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown"/>
+</p>
+
+<h3 align="center">🤖 Automation & AI</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/UiPath_Studio-DF8069?style=for-the-badge&logo=uipath&logoColor=white" alt="UiPath Studio"/>
+  <img src="https://img.shields.io/badge/UiPath_Orchestrator-DF8069?style=for-the-badge&logo=uipath&logoColor=white" alt="UiPath Orchestrator"/>
+  <img src="https://img.shields.io/badge/Document_Understanding-C79FBE?style=for-the-badge&logo=uipath&logoColor=white" alt="Document Understanding"/>
+  <img src="https://img.shields.io/badge/Power_Automate-387FC3?style=for-the-badge&logo=powerautomate&logoColor=white" alt="Power Automate"/>
+  <img src="https://img.shields.io/badge/Power_Apps-8C70B9?style=for-the-badge&logo=powerapps&logoColor=white" alt="Power Apps"/>
+  <img src="https://img.shields.io/badge/Power_Pages-8C70B9?style=for-the-badge" alt="Power Pages"/>
+  <img src="https://img.shields.io/badge/Copilot_Studio-63A7A7?style=for-the-badge" alt="Copilot Studio"/>
+</p>
+
+<h3 align="center">🏢 Enterprise Systems & Integration</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/SAP_GUI-0875B9?style=for-the-badge&logo=sap&logoColor=white" alt="SAP GUI"/>
+  <img src="https://img.shields.io/badge/SAP_BAPI-0875B9?style=for-the-badge&logo=sap&logoColor=white" alt="SAP BAPI"/>
+  <img src="https://img.shields.io/badge/ServiceNow-629A71?style=for-the-badge&logo=servicenow&logoColor=white" alt="ServiceNow"/>
+  <img src="https://img.shields.io/badge/SharePoint-168B87?style=for-the-badge&logo=microsoftsharepoint&logoColor=white" alt="SharePoint"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+  <img src="https://img.shields.io/badge/SFTP-747A95?style=for-the-badge" alt="SFTP"/>
+</p>
+
+<h3 align="center">🗄️ Data & Databases</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/SQLite-607D94?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
+  <img src="https://img.shields.io/badge/Supabase-3EAF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
+  <img src="https://img.shields.io/badge/Apache_Hive-D6B04C?style=for-the-badge&logo=apachehive&logoColor=white" alt="Apache Hive"/>
+  <img src="https://img.shields.io/badge/Apache_Sqoop-A4A0C6?style=for-the-badge&logo=apache&logoColor=white" alt="Apache Sqoop"/>
+  <img src="https://img.shields.io/badge/CSV-7A9C88?style=for-the-badge" alt="CSV"/>
+</p>
+
+<h3 align="center">🌐 Tools & Version Control</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-555666?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab"/>
+  <img src="https://img.shields.io/badge/Azure_DevOps-3982C4?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps"/>
+  <img src="https://img.shields.io/badge/GitHub_Pages-666677?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pages"/>
+  <img src="https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io"/>
+</p>
+
+---
+
+<h2 align="center">⚙️ What I Work On</h2>
+
+<p align="center">
+  🤖 <strong>RPA & Intelligent Document Processing</strong><br/>
+  Working with UiPath Studio, Orchestrator and Document Understanding.<br/><br/>
+  🔗 <strong>Enterprise Automation</strong><br/>
+  Integrating automated workflows with SAP, ServiceNow and data exchange processes.<br/><br/>
+  💻 <strong>Software Development</strong><br/>
+  Building Java applications, learning new development approaches and experimenting with web projects.<br/><br/>
+  📚 <strong>Research</strong><br/>
+  Exploring how manual and automated business processes compare in execution time,
+  errors, reliability and development effort.
+</p>
+
+---
+
+<h2 align="center">🌱 Featured Projects</h2>
+
+<p align="center">
+  <a href="https://github.com/AlenaStone/Tamogotchi">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=AlenaStone&repo=Tamogotchi&theme=tokyonight&hide_border=true" alt="Tamagotchi repository"/>
+  </a>
+  <a href="https://github.com/AlenaStone/newMainecoonWebseit">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=AlenaStone&repo=newMainecoonWebseit&theme=tokyonight&hide_border=true" alt="Maine Coon website repository"/>
+  </a>
+</p>
+
+<p align="center">
+  🐾 <strong>Tamagotchi 2.0</strong>: A JavaFX virtual pet and Pomodoro desktop application,
+  with achievements, XP, coins and saved progress.<br/><br/>
+  🐈 <strong>Maine Coon Cattery Website</strong>: A multilingual website created as a client project.
+</p>
+
+<p align="center">
+  <a href="https://github.com/AlenaStone?tab=repositories"><img src="https://img.shields.io/badge/Explore_my_repositories-B49ADB?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories"/></a>
+</p>
+
+---
+
+<h2 align="center">🎓 Education & Research</h2>
+
+<p align="center">
+  <strong>FH JOANNEUM · Software Design & Cloud Computing</strong><br/>
+  Graz, Austria<br/><br/>
+  <strong>Bachelor's thesis topic</strong><br/>
+  Business Process Automation: Comparing Manual and Automated Process Execution
+</p>
+
+---
+
+<h2 align="center">🧠 Beyond the Code</h2>
+
+<p align="center">
+  ♟️ Chess & strategy games · 🎮 Game development & gaming<br/>
+  🌍 Traveling · 🐈 My Devon Rex cat, Nosya · 💡 New ideas and side projects
+</p>
+
+---
+
+<h2 align="center">📊 GitHub Stats</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AlenaStone&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub statistics"/>
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlenaStone&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages"/>
+  <br/>
+  <img src="https://nirzak-streak-stats.vercel.app/?user=AlenaStone&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+</p>
+
+<h3 align="center">⚔️ Codewars</h3>
+<p align="center">
+  <a href="https://www.codewars.com/users/AlenaStone">
+    <img src="https://www.codewars.com/users/AlenaStone/badges/large" alt="Codewars badge"/>
+  </a>
 </p>
 
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AlenaStone&style=flat-square&color=blue" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=AlenaStone&label=Profile%20views&color=b49adb&style=flat-square" alt="Profile views"/>
 </p>
-
+<p align="center"><i>Automate the boring. Build the interesting.</i></p>
