@@ -23,19 +23,17 @@
 <h2 align="center">💫 About Me</h2>
 
 <p align="center">
-  Hi, I'm Alena! 👋<br/><br/>
-  I'm studying <strong>Software Design & Cloud Computing</strong> at FH JOANNEUM
-  and working in <strong>Digital & AI Enablement at AT&amp;S</strong>.<br/><br/>
-  I enjoy building applications and automating repetitive workflows,
-  particularly where software, business processes and enterprise systems meet.<br/><br/>
-  Java is the language that got me hooked on programming ☕,
-  but I'm always curious about new tools and technologies.<br/><br/>
-  For me, coding feels a bit like Sudoku: solving one small problem at a time
-  until the bigger picture finally makes sense.<br/><br/>
-  Before moving into software development, I worked in education.
-  Teaching helped me explain complex ideas and approach problems from different perspectives.<br/><br/>
-  I also love games, experimenting with side projects and occasionally coming up
-  with more ideas than I can realistically finish. 🎮
+  Hi, I'm Alena! 👋
+  <br><br>
+  I'm currently studying <strong>Software Design & Cloud Computing</strong> at FH JOANNEUM in Graz, Austria, while working in <strong>Digital & AI Enablement at AT&amp;S</strong>, where I have the opportunity to combine my passion for software development with business process automation, artificial intelligence and enterprise system integration.
+  <br><br>
+  Although Java was the language that originally made me fall in love with programming, my curiosity has gradually led me towards different technologies and areas of software engineering. What fascinates me most about programming is the process itself: taking a seemingly complicated problem, breaking it down into smaller pieces and eventually watching everything come together, much like solving a particularly challenging Sudoku puzzle. ☕
+  <br><br>
+  Before pursuing a career in software development, I worked in education, an experience that shaped the way I approach challenges, communicate complex ideas and look at problems from different perspectives. These skills continue to influence how I work and learn as a developer today.
+  <br><br>
+  Outside of my professional and academic life, I enjoy developing personal projects, exploring game development, playing chess and experimenting with new technologies. I'm naturally curious and constantly coming up with new ideas, which usually means that my list of potential projects grows considerably faster than my available free time.
+  <br><br>
+  For me, programming is not just a career path, but also a creative outlet that allows me to turn curiosity into something tangible, useful and occasionally just fun. 🎮
 </p>
 
 ---
